@@ -30,6 +30,6 @@ export default defineConfig({
       ]
     })
   },
-  site: 'https://dobla.do',
+  site: 'https://dobladov.github.io',
   integrations: [icon(), mdx(), sitemap()]
 })
